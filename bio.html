@@ -1,0 +1,340 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Digital Business | Official Links</title>
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family:
+          "Inter",
+          -apple-system,
+          BlinkMacSystemFont,
+          sans-serif;
+        background: linear-gradient(
+          135deg,
+          #0f172a 0%,
+          #1e293b 50%,
+          #334155 100%
+        );
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        padding: 20px;
+        color: #f1f5f9;
+      }
+
+      .container {
+        background: rgba(15, 23, 42, 0.95);
+        backdrop-filter: blur(20px);
+        border: 1px solid rgba(148, 163, 184, 0.2);
+        border-radius: 24px;
+        padding: 60px 40px;
+        max-width: 420px;
+        width: 100%;
+        box-shadow:
+          0 25px 50px -12px rgba(0, 0, 0, 0.5),
+          0 0 0 1px rgba(255, 255, 255, 0.05);
+        text-align: center;
+        position: relative;
+        overflow: hidden;
+      }
+
+      .container::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        height: 4px;
+        background: linear-gradient(90deg, #3b82f6, #10b981, #f59e0b, #ef4444);
+        border-radius: 24px 24px 0 0;
+      }
+
+      .profile-section {
+        margin-bottom: 40px;
+      }
+
+      .profile-pic {
+        width: 100px;
+        height: 100px;
+        border-radius: 20px;
+        margin: 0 auto 20px;
+        border: 3px solid rgba(59, 130, 246, 0.3);
+        box-shadow: 0 10px 30px rgba(59, 130, 246, 0.3);
+        object-fit: cover;
+        transition: all 0.3s ease;
+      }
+
+      .profile-pic:hover {
+        transform: scale(1.05);
+        border-color: #3b82f6;
+        box-shadow: 0 15px 40px rgba(59, 130, 246, 0.4);
+      }
+
+      .business-name {
+        font-size: 2em;
+        font-weight: 700;
+        background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+        margin-bottom: 8px;
+        letter-spacing: -0.02em;
+      }
+
+      .tagline {
+        color: #94a3b8;
+        font-size: 1.05em;
+        font-weight: 400;
+        margin-bottom: 12px;
+      }
+
+      .business-info {
+        color: #64748b;
+        font-size: 0.9em;
+        font-weight: 500;
+      }
+
+      .links {
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+        margin-top: 20px;
+      }
+
+      .link-btn {
+        display: flex;
+        align-items: center;
+        gap: 16px;
+        padding: 20px 24px;
+        background: rgba(255, 255, 255, 0.08);
+        backdrop-filter: blur(10px);
+        color: #f1f5f9;
+        text-decoration: none;
+        border-radius: 16px;
+        font-size: 1em;
+        font-weight: 500;
+        transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        position: relative;
+        overflow: hidden;
+      }
+
+      .link-btn::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: -100%;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(
+          90deg,
+          transparent,
+          rgba(255, 255, 255, 0.2),
+          transparent
+        );
+        transition: left 0.5s;
+      }
+
+      .link-btn:hover::before {
+        left: 100%;
+      }
+
+      .link-btn:hover {
+        transform: translateY(-4px);
+        background: rgba(255, 255, 255, 0.15);
+        border-color: rgba(255, 255, 255, 0.2);
+        box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+      }
+
+      .link-btn i {
+        font-size: 1.25em;
+        width: 44px;
+        height: 44px;
+        background: rgba(255, 255, 255, 0.15);
+        border-radius: 12px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-shrink: 0;
+      }
+
+      /* Platform Colors */
+      .whatsapp i {
+        background: rgba(34, 197, 94, 0.3);
+      }
+      .whatsapp:hover i {
+        background: rgba(34, 197, 94, 0.5);
+      }
+
+      .instagram i {
+        background: rgba(245, 158, 11, 0.3);
+      }
+      .instagram:hover i {
+        background: rgba(245, 158, 11, 0.5);
+      }
+
+      .tiktok i {
+        background: rgba(236, 72, 153, 0.3);
+      }
+      .tiktok:hover i {
+        background: rgba(236, 72, 153, 0.5);
+      }
+
+      .lynk i {
+        background: rgba(59, 130, 246, 0.3);
+      }
+      .lynk:hover i {
+        background: rgba(59, 130, 246, 0.5);
+      }
+
+      .footer {
+        margin-top: 40px;
+        padding-top: 24px;
+        border-top: 1px solid rgba(148, 163, 184, 0.2);
+        color: #64748b;
+        font-size: 0.85em;
+      }
+
+      @media (max-width: 480px) {
+        .container {
+          padding: 48px 32px;
+          margin: 10px;
+        }
+
+        .business-name {
+          font-size: 1.75em;
+        }
+
+        .link-btn {
+          padding: 18px 20px;
+          font-size: 0.95em;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="profile-section">
+        <img src="Logo.png" alt="Business Logo" class="profile-pic" />
+        <h1 class="business-name">DigiStyle Indonesia</h1>
+        <p class="tagline">Digital Marketing & Business Solutions</p>
+        <div class="business-info">
+          📧 contact@digistyle.co | 🌐 digistyle.co
+        </div>
+      </div>
+
+      <div class="links">
+        <!-- WHATSAPP -->
+        <a
+          href="https://whatsapp.com/channel/0029VbCiMLsJuyA4jzuEBR3K"
+          class="link-btn whatsapp"
+          target="_blank"
+        >
+          <i class="fab fa-whatsapp"></i>
+          <span>Saluran WhatsApp</span>
+        </a>
+
+        <!-- INSTAGRAM -->
+        <a
+          href="https://instagram.com/digistyle_indonesia222"
+          class="link-btn instagram"
+          target="_blank"
+        >
+          <i class="fab fa-instagram"></i>
+          <span>Instagram Business</span>
+        </a>
+
+        <!-- TIKTOK -->
+        <a
+          href="https://tiktok.com/@digistyle_indonesia111"
+          class="link-btn tiktok"
+          target="_blank"
+        >
+          <i class="fab fa-tiktok"></i>
+          <span>TikTok Ads</span>
+        </a>
+
+        <!-- LYNK.ID -->
+        <a
+          href="https://lynk.id/digistyleindonesia"
+          class="link-btn lynk"
+          target="_blank"
+        >
+          <i class="fas fa-link"></i>
+          <span>All Services lynk.id</span>
+        </a>
+      </div>
+
+      <div class="footer">
+        <p>© 2026 DigiStyle Indonesia. All rights reserved.</p>
+      </div>
+    </div>
+
+    <script>
+      // Smooth hover effects & analytics
+      document.querySelectorAll(".link-btn").forEach((btn, index) => {
+        btn.addEventListener("mouseenter", function () {
+          this.style.transform = "translateY(-4px) scale(1.02)";
+        });
+
+        btn.addEventListener("mouseleave", function () {
+          this.style.transform = "translateY(0) scale(1)";
+        });
+
+        // Click ripple effect
+        btn.addEventListener("click", function (e) {
+          const ripple = document.createElement("span");
+          const rect = this.getBoundingClientRect();
+          const size = Math.max(rect.width, rect.height);
+          const x = e.clientX - rect.left - size / 2;
+          const y = e.clientY - rect.top - size / 2;
+
+          ripple.style.cssText = `
+                    position: absolute;
+                    width: ${size}px;
+                    height: ${size}px;
+                    left: ${x}px;
+                    top: ${y}px;
+                    background: rgba(255,255,255,0.4);
+                    border-radius: 50%;
+                    transform: scale(0);
+                    animation: ripple 0.6s linear;
+                    pointer-events: none;
+                `;
+
+          this.style.position = "relative";
+          this.appendChild(ripple);
+
+          setTimeout(() => ripple.remove(), 600);
+        });
+      });
+    </script>
+
+    <style>
+      @keyframes ripple {
+        to {
+          transform: scale(2);
+          opacity: 0;
+        }
+      }
+    </style>
+  </body>
+</html>
